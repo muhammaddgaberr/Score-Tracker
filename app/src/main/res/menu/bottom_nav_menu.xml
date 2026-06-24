@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/add_circle"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/nav_players"
+        android:icon="@drawable/people"
+        android:title="@string/nav_players" />
+    <item
+        android:id="@+id/nav_history"
+        android:icon="@drawable/trophy"
+        android:title="@string/nav_history" />
+</menu>

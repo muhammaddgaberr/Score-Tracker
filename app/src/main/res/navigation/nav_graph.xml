@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.scoretracker.ui.home.HomeFragment"
+        android:label="@string/nav_home" />
+
+    <fragment
+        android:id="@+id/nav_players"
+        android:name="com.example.scoretracker.ui.players.PlayersFragment"
+        android:label="@string/nav_players" />
+
+    <fragment
+        android:id="@+id/nav_history"
+        android:name="com.example.scoretracker.ui.history.HistoryFragment"
+        android:label="@string/nav_history">
+        <action
+            android:id="@+id/action_history_to_matchDetail"
+            app:destination="@id/matchDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/matchDetailFragment"
+        android:name="com.example.scoretracker.ui.history.MatchDetailFragment"
+        android:label="Match Detail">
+        <argument
+            android:name="player1Id"
+            app:argType="long" />
+        <argument
+            android:name="player2Id"
+            app:argType="long" />
+    </fragment>
+
+</navigation>

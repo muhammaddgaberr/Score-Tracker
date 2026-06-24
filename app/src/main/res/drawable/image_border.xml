@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://getandroid.com"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:shape="rectangle"
+    tools:ignore="NamespaceTypo">
+
+    <!-- This creates the transparent or solid center inside the frame -->
+    <solid android:color="@android:color/transparent" />
+
+    <!-- This creates your border thickness and color -->
+    <stroke
+        android:width="4dp"
+        android:color="#FF0000" />
+
+    <!-- Optional: Add this if you want rounded corners -->
+    <corners android:radius="20dp" />
+</shape>

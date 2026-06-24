@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Score Tracker</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_players">Players</string>
+    <string name="nav_history">History</string>
+
+    <!-- Home Fragment -->
+    <string name="home_title">Score Tracker</string>
+    <string name="home_subtitle">Add a new match result</string>
+    <string name="label_player_1">Player 1</string>
+    <string name="label_player_2">Player 2</string>
+    <string name="label_score">Score</string>
+    <string name="vs">VS</string>
+    <string name="btn_add_match">Add Match</string>
+    <string name="penalty_title">Who won on penalties?</string>
+
+    <!-- Players Fragment -->
+    <string name="players_title">Players</string>
+    <string name="players_subtitle">Manage your player profiles</string>
+    <string name="player_tap_to_edit">Tap to edit</string>
+    <string name="btn_add_player">Add new player</string>
+    <string name="cd_edit_player">Edit player</string>
+    <string name="cd_delete_player">Delete player</string>
+    <string name="cd_player_avatar">Player avatar</string>
+    <string name="empty_players">No players yet.\nTap + to add your first player.</string>
+
+    <!-- Add / Edit Player Dialog -->
+    <string name="dialog_add_player_title">New Player</string>
+    <string name="dialog_edit_player_title">Edit Player</string>
+    <string name="hint_player_name">Player name</string>
+    <string name="btn_pick_photo">Pick Photo</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+
+    <!-- History Fragment -->
+    <string name="history_title">History</string>
+    <string name="history_subtitle">Total points per matchup</string>
+    <string name="tab_standings">Standings</string>
+    <string name="tab_all_matches">All Matches</string>
+    <string name="empty_history">No matches recorded yet.\nGo to Home to add one.</string>
+    <string name="label_pts_format">%1$s pts</string>
+
+    <!-- Match History Detail -->
+    <string name="cd_back">Back</string>
+    <string name="penalties_label">Penalties → %1$s</string>
+    <string name="pts_awarded">+%1$s pts → %2$s</string>
+</resources>

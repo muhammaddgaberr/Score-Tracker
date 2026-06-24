@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Error messages -->
+    <string name="error_name_required">Name is required</string>
+    <string name="error_same_player">Please select two different players</string>
+    <string name="error_no_players">Add at least 2 players first</string>
+
+    <!-- Snackbar / Toast -->
+    <string name="match_saved">Match saved!</string>
+    <string name="player_deleted">Player deleted</string>
+</resources>

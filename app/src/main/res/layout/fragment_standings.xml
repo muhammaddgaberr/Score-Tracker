@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary">
+
+    <!-- Empty State -->
+    <TextView
+        android:id="@+id/tv_empty_standings"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="@string/empty_history"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"
+        android:lineSpacingMultiplier="1.4"
+        android:visibility="gone" />
+
+    <!-- Standings List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_standings"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="@dimen/spacing_lg"
+        android:paddingTop="0dp"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp" />
+
+</FrameLayout>
